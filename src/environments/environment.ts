@@ -1,5 +1,5 @@
 export const environment = {
   production: true,
-  apiUrl: 'http://localhost:8080',
+  apiUrl: 'grapevine-backend-production-7e1d23f5.up.railway.app',
   version: '1.1',
 };
